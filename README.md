@@ -2,7 +2,7 @@
 
 《赛尔号》Unity 版的 Windows 对战记录工具。对手换下精灵后，你仍可以从阵容栏查看它最近一次的体力、技能和剩余 PP，并追溯数值来自哪一回合。
 
-**[下载 SeerHP3.exe · v3.0.7](https://github.com/6xPp/Seer-HP-PP-Visible/releases/SeerHP3.exe)**　·　[使用说明](./GUIDE.md)　·　[血量与技能 PP 获取机制](./MECHANISM.md)
+**[下载 SeerHP3.exe · v3.0.7](https://github.com/6xPp/Seer-HP-PP-Visible/releases/latest/download/SeerHP3.exe)**　·　[使用说明](./GUIDE.md)　·　[血量与技能 PP 获取机制](./MECHANISM.md)
 
 ## 开始记录
 
